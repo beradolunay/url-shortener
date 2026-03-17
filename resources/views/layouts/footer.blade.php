@@ -23,7 +23,7 @@
                 <div class="row">
                     <div class="col-12">
                         <div class="d-flex shadow rounded-start-4 rounded-end-4 border overflow-hidden">
-                            <a href="https://www.github.net/" target="_blank" class="border-0 border-start border-end d-flex align-items-center btn btn-outline-secondary text-start w-100 rounded-0 fs-7">
+                            <a href="https://github.com/beradolunay" target="_blank" class="border-0 border-start border-end d-flex align-items-center btn btn-outline-secondary text-start w-100 rounded-0 fs-7">
                                 Github
                                 <i class="ti ti-brand-github ms-auto"></i>
                             </a>

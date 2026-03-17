@@ -27,12 +27,21 @@
                     <i class="ti ti-sun ps-2 fs-5"></i>
                     <i class="ti ti-moon-stars ps-2 fs-5"></i>
                 </div>
-                <div class="dark-light-switcher d-flex align-items-center justify-content-center d-md-none d-lg-none" style="cursor: pointer;">
-                    <i class="ti ti-user fs-4" data-bs-toggle="modal" data-bs-target="#loginModal"></i>
-                </div>
-                <button type="button" class="btn btn-outline-secondary d-none d-md-block text-nowrap me-5 mt-2" data-bs-toggle="modal" data-bs-target="#loginModal">
-                    <i class="ti ti-user"></i> Giriş Yap
-                </button>
+                @auth
+                    <div class="dark-light-switcher d-flex align-items-center justify-content-center d-md-none d-lg-none" style="cursor: pointer;">
+                        <i class="ti ti-user fs-4" data-bs-toggle="modal" data-bs-target="#profileModal"></i>
+                    </div>
+                    <button type="button" class="btn btn-outline-secondary d-none d-md-block text-nowrap me-5 mt-2" data-bs-toggle="modal" data-bs-target="#profileModal">
+                        <i class="ti ti-user"></i> Profil
+                    </button>
+                @else
+                    <div class="dark-light-switcher d-flex align-items-center justify-content-center d-md-none d-lg-none" style="cursor: pointer;">
+                        <i class="ti ti-user fs-4" data-bs-toggle="modal" data-bs-target="#loginModal"></i>
+                    </div>
+                    <button type="button" class="btn btn-outline-secondary d-none d-md-block text-nowrap me-5 mt-2" data-bs-toggle="modal" data-bs-target="#loginModal">
+                        <i class="ti ti-user"></i> Giriş Yap
+                    </button>
+                @endauth
             </div>
         </div>
     </nav>

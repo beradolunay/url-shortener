@@ -29,12 +29,25 @@
                         Hızlı ve takip edilebilir bağlantılar oluşturun, paylaşın ve yönetin.
                     </p>
                     <div class="box-700 position-absolute bottom-0 start-50 translate-middle-x z-1 mb-12rem">
-                        <div class="input-group mb-3">
-                            <input type="text" name="url" class="form-control" name="long_url"
-                                placeholder="Kısaltılacak URL" aria-label="Kısaltılacak URL"
-                                aria-describedby="button-addon2">
-                            <button class="btn btn-outline-secondary" type="button" id="button-addon2"><i
-                                    class="ti ti-scissors"></i> Kısalt</button>
+                        <form id="shorten-form" action="{{ route('url.shorten') }}" method="POST">
+                            @csrf
+                            <div class="input-group mb-3">
+                                <input type="url" name="url" id="shorten-input" class="form-control"
+                                    placeholder="Kısaltılacak URL (https://...)" aria-label="Kısaltılacak URL"
+                                    aria-describedby="shorten-btn" required>
+                                <button class="btn btn-outline-secondary" type="submit" id="shorten-btn">
+                                    <i class="ti ti-scissors"></i> Kısalt
+                                </button>
+                            </div>
+                        </form>
+                        <div id="shorten-result" class="d-none rounded-3 py-3 px-4" style="background-color: #f0f4e9;">
+                            <small class="text-muted fw-medium d-block mb-1">Link başarıyla kısaltıldı</small>
+                            <div class="d-flex align-items-center justify-content-between">
+                                <a id="shorten-result-url" href="#" target="_blank" rel="noopener" class="fw-bold text-dark text-decoration-none"></a>
+                                <button class="btn btn-sm btn-primary ms-3" id="shorten-copy-btn" type="button">
+                                    <i class="ti ti-copy"></i> Kopyala
+                                </button>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -98,6 +111,7 @@
                     </div>
                 </div>
             </div>
+            <div class="section-end-gradient"></div>
         </section>
 
         <!-- Home Section 3-->

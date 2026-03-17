@@ -21,7 +21,13 @@ class User extends Authenticatable
         'name',
         'email',
         'password',
+        'google_id',
     ];
+
+    public function urls()
+    {
+        return $this->hasMany(\App\Models\Url::class);
+    }
 
     /**
      * The attributes that should be hidden for serialization.
@@ -29,6 +35,7 @@ class User extends Authenticatable
      * @var list<string>
      */
     protected $hidden = [
+        'google_id',
         'password',
         'remember_token',
     ];

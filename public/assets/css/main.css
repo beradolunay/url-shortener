@@ -15974,6 +15974,21 @@ a.text-hover-white:hover {
 }
 /*# sourceMappingURL=main.css.map */
 
+.section-end-gradient {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 150px;
+    background: linear-gradient(to bottom, rgba(255, 255, 255, 0), #ffffff);
+    z-index: 2;
+    pointer-events: none;
+}
+
+[data-bs-theme="dark"] .section-end-gradient {
+    display: none !important;
+}
+
 
 .pricing-wrapper {
   background: #ffffff;
@@ -16053,6 +16068,7 @@ a.text-hover-white:hover {
   color: #ffffff !important;
   border-color: #495057 !important;
 }
+
 [data-bs-theme="dark"] .btn-google:hover {
   background-color: #343a40 !important;
   border-color: #6c757d !important;
@@ -16074,8 +16090,6 @@ a.text-hover-white:hover {
     border-color: #b02a37 !important;
     color: #ffffff !important;
 }
-
-
 
 [data-bs-theme="dark"] .home3_section2 {
     background: linear-gradient(180deg, 
